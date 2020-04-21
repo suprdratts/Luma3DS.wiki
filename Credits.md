@@ -1,5 +1,5 @@
-Luma3DS is being developed by @AuroraWright and @TuxSH.  
-We would like to thank, in no particular order:  
+Luma3DS is being developed by @AuroraWright and @TuxSH. 
+They would like to thank, in no particular order:  
 - @Reisyukaku who wrote ReiNand, on which this was originally based on.
 - @TiniVi who suggested how to find a way to detect an A9LH environment, and figured out screen deinit.
 - @delebile who provided the FIRM writes blocking patch and the new reboot patch (which was then also heavily revised/cleaned up by @mid-kid of CakesFW), and provided the LayeredFS implementation (which was improved by @svanheulen).
