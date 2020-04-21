@@ -1,0 +1,1 @@
+Currently being replaced with the Luma3DS wiki.
